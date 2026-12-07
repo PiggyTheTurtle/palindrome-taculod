@@ -17,7 +17,7 @@ int main() {
         size++;
     }
  
-        printf("The word is: %s\n", characters);
+     printf("The word is: %s\n", characters);
  
  //determine if palindrome
      int head = 0;
@@ -39,5 +39,5 @@ int main() {
         printf("\n Not Palindrome.");
     }
     
- return 1;
+ return 0;
 }
